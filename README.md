@@ -31,7 +31,7 @@ The asset does not.
 
 ```
 CURRENT PRINT        #000002
-RESERVE              0.014710255801033485 ETH
+RESERVE              0.01472601832093437 ETH
 
 [OPEN]        -> CLOSED        -> CONVERTING    -> FINALIZED
 ```
@@ -53,15 +53,15 @@ Selected asset [`0x2d1f7226bd1f780af6b9a49dcc0ae00e8df4bdee`](https://etherscan.
 
 ```
 FINALIZED PRINTS     1
-LAST VERIFIED BLOCK  26619951
+LAST VERIFIED BLOCK  26624708
 ENGINE STATUS        SYNCED
 ```
 
-Token [`0xe3004E6b1782120D434DA18b7C6575a06Cd0a607`](https://etherscan.io/address/0xe3004E6b1782120D434DA18b7C6575a06Cd0a607) · block [26619951](https://etherscan.io/block/26619951)
+Token [`0xe3004E6b1782120D434DA18b7C6575a06Cd0a607`](https://etherscan.io/address/0xe3004E6b1782120D434DA18b7C6575a06Cd0a607) · block [26624708](https://etherscan.io/block/26624708)
 
 [Current](live/current.json) · [Latest](live/latest.json) · [Status](live/status.json) · [All PRINTs](prints/)
 
-*Read from finalized Ethereum state through public RPC. Updated 2026-12-13T08:14:16.048Z.*
+*Read from finalized Ethereum state through public RPC. Updated 2026-12-14T00:06:15.749Z.*
 
 <!-- MARKETPRINT:LIVE:END -->
 

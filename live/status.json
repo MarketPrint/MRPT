@@ -3,10 +3,10 @@
   "chainId": 1,
   "tokenAddress": "0xe3004E6b1782120D434DA18b7C6575a06Cd0a607",
   "deployBlock": 25992538,
-  "lastVerifiedBlock": 26762255,
-  "lastVerifiedBlockHash": "0xd1cf994aaa55f36dabb1e9b9d71d8ee9649ad4ca27a5584a67e853308beeeda2",
+  "lastVerifiedBlock": 26764348,
+  "lastVerifiedBlockHash": "0x1d3c69e2b7e9c35c2c8765d2388861524edb7e6831fe8d21d51ee741dce0c925",
   "currentPrintId": 2,
   "finalizedPrints": 1,
   "engineStatus": "SYNCED",
-  "updatedAt": "2027-01-02T05:32:15.906Z"
+  "updatedAt": "2027-01-02T12:36:58.331Z"
 }
